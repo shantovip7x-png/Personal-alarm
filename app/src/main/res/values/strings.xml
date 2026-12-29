@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">দৈনিক রিমাইন্ডার</string>
+    <string name="app_subtitle">Daily Reminder • অফলাইন</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">রিমাইন্ডার</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="cd_back">পিছনে যান</string>
+    <string name="cd_settings">সেটিংস খুলুন</string>
+
+    <!-- Notification channel -->
+    <string name="channel_name">দৈনিক রিমাইন্ডার</string>
+    <string name="channel_description">সকালে ওঠা, দুপুরে গোসল এবং রাতে ঘুমানোর জন্য উচ্চ অগ্রাধিকারযুক্ত দৈনিক নোটিফিকেশন</string>
+
+    <!-- Defaults -->
+    <string name="reminder_wake_title">সকালে ওঠা</string>
+    <string name="reminder_wake_body">সুপ্রভাত! নতুন দিন শুরু করার সময় হয়েছে। এক গ্লাস পানি খেয়ে নিন।</string>
+    <string name="reminder_bath_title">গোসল</string>
+    <string name="reminder_bath_body">দুপুরের গোসলের সময় হয়েছে। সতেজ ও ফুরফুরে হয়ে নিন!</string>
+    <string name="reminder_sleep_title">ঘুমানো</string>
+    <string name="reminder_sleep_body">ঘুমানোর সময় হয়েছে। ফোন রেখে শান্ত মনে বিশ্রাম নিন।</string>
+
+    <!-- Home actions & labels -->
+    <string name="action_change_time">সময় বদলান</string>
+    <string name="action_edit_message">বার্তা এডিট</string>
+    <string name="action_test_notification">Test Notification</string>
+    <string name="action_test_notification_bn">টেস্ট নোটিফিকেশন</string>
+    <string name="action_snooze_5_min">৫ মিনিট স্নুজ</string>
+    <string name="action_dismiss">বন্ধ করুন</string>
+    <string name="action_grant_permission">পারমিশন দিন</string>
+    <string name="action_save">সেভ করুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_reschedule_all">সব রিমাইন্ডার রি-শিডিউল করুন</string>
+    <string name="action_open_settings">সেটিংস খুলুন</string>
+
+    <!-- Snackbars & messages -->
+    <string name="snackbar_reminder_saved">রিমাইন্ডার সেভ হয়েছে</string>
+    <string name="snackbar_test_sent">টেস্ট নোটিফিকেশন পাঠানো হয়েছে</string>
+    <string name="snackbar_snooze_set">৫ মিনিট পর স্নুজ রিমাইন্ডার সেট হয়েছে</string>
+    <string name="snackbar_rescheduled">সব চালু রিমাইন্ডার পুনরায় সেট হয়েছে</string>
+    <string name="snackbar_permission_needed">নোটিফিকেশন দেখাতে আগে পারমিশন দিন</string>
+    <string name="snackbar_settings_unavailable">এই ডিভাইসে সরাসরি সেটিংস পাতা খোলা যায়নি</string>
+
+    <!-- Status strings -->
+    <string name="status_active">চালু</string>
+    <string name="status_paused">বন্ধ</string>
+    <string name="status_granted">অনুমোদিত</string>
+    <string name="status_denied">অনুমতি নেই</string>
+    <string name="status_exact_mode">নির্ভুল সময় (Exact)</string>
+    <string name="status_inexact_fallback">বিকল্প সময় (Inexact Fallback)</string>
+    <string name="status_battery_unrestricted">অনিয়ন্ত্রিত (সুপারিশকৃত)</string>
+    <string name="status_battery_restricted">অপটিমাইজড (দেরি হতে পারে)</string>
+
+    <!-- Permission banners -->
+    <string name="perm_banner_notif_title">নোটিফিকেশন পারমিশন প্রয়োজন</string>
+    <string name="perm_banner_notif_body">প্রতিদিন ঠিক সময়ে রিমাইন্ডার পেতে নোটিফিকেশন অনুমতি দিন। অনুমতি না থাকলেও অ্যাপ নিরাপদে চালু থাকবে।</string>
+    <string name="perm_banner_exact_title">Exact Alarm পারমিশন বন্ধ আছে</string>
+    <string name="perm_banner_exact_body">Android 12+ এ একদম সঠিক মিনিটে অ্যালার্ম দিতে Exact Alarm চালু করুন। বন্ধ থাকলে বিকল্প মোডে (inexactAllowWhileIdle) নিরাপদে শিডিউল হবে।</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস ও নির্ভরযোগ্যতা</string>
+    <string name="settings_permissions_header">পারমিশন স্ট্যাটাস</string>
+    <string name="settings_notif_title">নোটিফিকেশন পারমিশন</string>
+    <string name="settings_notif_desc_android13">Android 13+ এ রিমাইন্ডার দেখাতে POST_NOTIFICATIONS অনুমতি জরুরি।</string>
+    <string name="settings_notif_desc_legacy">এই Android সংস্করণে নোটিফিকেশন অনুমতি সিস্টেম সেটিংস থেকে নিয়ন্ত্রণ করা যায়।</string>
+    <string name="settings_exact_title">Exact Alarm পারমিশন (Android 12+)</string>
+    <string name="settings_exact_desc">অনুমতি না পেলে অ্যাপ ক্র্যাশ না করে inexactAllowWhileIdle ফলব্যাক ব্যবহার করে।</string>
+    <string name="settings_exact_legacy">এই Android সংস্করণে আলাদা Exact Alarm অনুমতি লাগে না।</string>
+
+    <string name="settings_reliability_header">ব্যাকগ্রাউন্ড ও রিবুট সুরক্ষা</string>
+    <string name="settings_battery_title">ব্যাটারি অপটিমাইজেশন বন্ধের গাইড</string>
+    <string name="settings_battery_desc">কিছু ফোনে ব্যাটারি সেভার রিমাইন্ডারে দেরি করতে পারে। আমরা জোর করে কিছু বন্ধ করি না—চাইলে নিচের নির্দেশনা মেনে নিজেই সেট করতে পারেন।</string>
+    <string name="settings_open_battery">ব্যাটারি সেটিংস দেখুন</string>
+
+    <string name="settings_reboot_title">Reboot-এর পর রিমাইন্ডার আবার সেট হবে</string>
+    <string name="settings_reboot_body">ফোন রিস্টার্ট, অ্যাপ আপডেট বা টাইমজোন পরিবর্তন হলে চালু থাকা সব রিমাইন্ডার স্বয়ংক্রিয়ভাবে পুনরায় শিডিউল হয়।</string>
+    <string name="settings_timezone_label">বর্তমান টাইমজোন</string>
+
+    <string name="settings_theme_header">থিম (Color Matrix)</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+
+    <string name="settings_testing_header">রিয়েল ডিভাইস টেস্ট নির্দেশনা</string>
+    <string name="settings_testing_body">Emulator-এ ডোজ মোড ও OEM ব্যাটারি সেভার ঠিকমতো বোঝা যায় না। আসল ফোনে নিচের ধাপগুলো পরীক্ষা করুন:</string>
+</resources>

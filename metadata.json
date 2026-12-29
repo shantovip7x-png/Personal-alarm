@@ -1,0 +1,6 @@
+{
+  "name": "দৈনিক রিমাইন্ডার",
+  "description": "অফলাইন দৈনিক রিমাইন্ডার অ্যাপ — সকালে ঘুম থেকে ওঠা, দুপুরে গোসল ও রাতে ঘুমানোর জন্য নির্ভরযোগ্য লোকাল নোটিফিকেশন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
